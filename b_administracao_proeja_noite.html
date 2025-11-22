@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+<div style="margin-top: 20px;">
+  <button id="btnPDF">📄 Gerar PDF</button>
+</div>
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>19:00 - 19:35</td>
+        <td class="editavel">Educação Física</td>
+        <td class="editavel">Física</td>
+        <td class="editavel">Artes</td>
+        <td class="editavel">Sociologia</td>
+        <td class="editavel">Economia Mercado</td>
+      </tr>
+      <tr>
+        <td>19:35 - 20:10</td>
+        <td class="editavel">Estatística Apli</td>
+        <td class="editavel">Geografia</td>
+        <td class="editavel">Biologia</td>
+        <td class="editavel">Inglês</td>
+        <td class="editavel">Economia Mercado</td>
+      </tr>
+      <tr>
+        <td>20:10 - 20:45</td>
+        <td class="editavel">Estatística Apli</td>
+        <td class="editavel">Português</td>
+        <td class="editavel">Fundamentos ADM</td>
+        <td class="editavel">Química</td>
+        <td class="editavel">História</td>
+      </tr>
+      <tr>
+        <td>20:45 - 21:20</td>
+        <td class="editavel">Edu Amb Sust Clima</td>
+        <td class="editavel">Português</td>
+        <td class="editavel">Fundamentos ADM</td>
+        <td class="editavel">Matemática</td>
+        <td class="editavel">História</td>
+      </tr>
+      <tr>
+        <td>21:20 - 21:55</td>
+        <td class="editavel">Projeto De Vida</td>
+        <td class="editavel">Informática</td>
+        <td class="editavel">Fundamentos ADM</td>
+        <td class="editavel">Matemática</td>
+        <td class="editavel"></td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+    <script src="main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</body>
+</html>

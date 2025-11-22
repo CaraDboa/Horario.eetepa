@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+<div style="margin-top: 20px;">
+  <button id="btnPDF">📄 Gerar PDF</button>
+</div>
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="editavel">19:00 - 19:35</td>
+        <td class="editavel">Projeto de Vida</td><td class="editavel">Geografia</td><td class="editavel">Biologia</td><td class="editavel">Química</td><td class="editavel">Primeiros Socorros</td>
+      </tr>
+      <tr>
+        <td class="editavel">19:35 - 20:10</td>
+        <td class="editavel">Ed.Física</td><td class="editavel">Física</td><td class="editavel">Arte</td><td class="editavel">Sociologia</td><td class="editavel">Primeiros Socorros</td>
+      </tr>
+      <tr>
+        <td class="editavel">20:10 - 20:45</td>
+        <td class="editavel">Edu Amb Sust Clima</td><td class="editavel">Matemática</td><td class="editavel">Acidente TRAB</td><td class="editavel">Inglês</td><td class="editavel">Português</td>
+      </tr>
+      <tr>
+        <td class="editavel">20:45 - 21:20</td>
+        <td class="editavel">Hig e Med</td><td class="editavel">Matemática</td><td class="editavel">Acidente TRAB</td><td class="editavel">Projeto INT</td><td class="editavel">Português</td>
+      </tr>
+      <tr>
+        <td class="editavel">21:20 - 21:55</td>
+        <td class="editavel">Hig e Med</td><td class="editavel">P.C.P</td><td class="editavel"></td><td class="editavel">Projeto INT</td><td class="editavel">História e Filos</td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+ <link rel="stylesheet" href="main.js">
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</body>
+</html>

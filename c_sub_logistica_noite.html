@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+<div style="margin-top: 20px;">
+  <button id="btnPDF">📄 Gerar PDF</button>
+</div>
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="editavel">19:00 - 19:35</td>
+        <td class="editavel">Saúde e Seg TR</td>
+        <td class="editavel">Estatistica APLIC</td>
+        <td class="editavel">Gestão de CUST</td>
+        <td class="editavel">Gestão de TRANS</td>
+        <td class="editavel">Projeto int</td>
+      </tr>
+      <tr>
+        <td class="editavel">19:35 - 20:10</td>
+        <td class="editavel">Saúde e Seg TR</td>
+        <td class="editavel">Estatistica APLIC</td>
+        <td class="editavel">Gestão de CUST</td>
+        <td class="editavel">Gestão de TRANS</td>
+        <td class="editavel">Projeto int</td>
+      </tr>
+      <tr>
+        <td class="editavel">20:10 - 20:45</td>
+        <td class="editavel">Espanhol</td>
+        <td class="editavel">Gestão de Pess</td>
+        <td class="editavel">Gestão de CUST</td>
+        <td class="editavel">Gestão de TRANS</td>
+        <td class="editavel">Tecnologia</td>
+      </tr>
+      <tr>
+        <td class="editavel">20:45 - 21:20</td>
+        <td class="editavel">Espanhol</td>
+        <td class="editavel">Gestão de Pess</td>
+        <td class="editavel">Legislação APLI</td>
+        <td class="editavel">Gestão de DISTR</td>
+        <td class="editavel">Tecnologia</td>
+      </tr>
+      <tr>
+        <td class="editavel">21:20 - 21:55</td>
+        <td class="editavel"></td>
+        <td class="editavel">Gestão de Pess</td>
+        <td class="editavel">Legislação APLI</td>
+        <td class="editavel">Gestão de DISTR</td>
+        <td class="editavel">Tecnologia</td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+    <script src="main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</body>
+</html>
